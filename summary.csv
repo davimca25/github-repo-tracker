@@ -1,4 +1,4 @@
 repo,stars,forks,open_issues,stars_delta,forks_delta,open_issues_delta
-pallets/flask,74789,17341,4,10,0,0
-pandas-dev/pandas,50807,20817,1761,7,4,-18
-psf/requests,54896,10864,262,3,-17,0
+pallets/flask,74698,17335,4,-91,-6,0
+pandas-dev/pandas,50817,20826,1751,10,9,-10
+psf/requests,54892,10859,264,-4,-5,2
